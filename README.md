@@ -30,8 +30,7 @@ Our mission is to empower startups, SMEs, and enterprises with high-quality soft
 - 📊 Admin Dashboards
 - 📚 EdTech Platforms
 - 🏢 ERP & CRM Systems
-- 🏠 Rental Management Systems
-- 🌾 AgriTech Solutions
+- 🏠 Management Systems
 - 💳 Payment Integration
 - 🤖 AI-Powered Applications
 - ⚡ Custom SaaS Products
@@ -124,8 +123,6 @@ Our mission is to empower startups, SMEs, and enterprises with high-quality soft
 
 Coming Soon...
 
-- 🏠 Rental Platform
-- 🌾 AgriTech Marketplace
 - 🛒 E-Commerce Solution
 - 📚 Education Platform
 - 📈 Business Management System
