@@ -6,7 +6,7 @@
 
 We develop modern web applications, SaaS platforms, AI-powered solutions, and custom business software that help organizations grow faster through technology.
 
-[Website](https://rapidgrowit.com) • [GitHub](https://github.com/rapidgrow23)
+[Website](https://rapidgrow23.com) • [GitHub](https://github.com/rapidgrow23)
 
 </div>
 
@@ -154,9 +154,9 @@ To become a globally trusted software company by building innovative digital pro
 
 ## 📫 Connect With Us
 
-🌐 Website: https://rapidgrowit.com
+🌐 Website: https://rapidgrow23.com
 
-📧 Email: hello@rapidgrowit.com
+📧 Email: info@rapidgrow23.com
 
 💼 GitHub: https://github.com/rapidgrow23
 
